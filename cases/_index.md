@@ -125,6 +125,7 @@
 |---|---|---|
 | creative-drama/ | doubao-creative-drama | 短剧流水线，候选优先补 |
 | newmedia-writing/ | doubao-newmedia-writing | 新媒体写作 |
+| commerce-script/ | doubao-commerce-script（团队自建，不计入内置 Skill） | v0.1 已搭建，待豆包客户端真实素材实测后入库 |
 | video-extract/ | video-extract | 视频理解，候选优先补 |
 | academic-evaluator/ | doubao-academic-evaluator | 学术诊断 |
 | academic-polish/ | doubao-academic-polish | 论文产出 |
